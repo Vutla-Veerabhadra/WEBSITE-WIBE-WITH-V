@@ -1,0 +1,987 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WIBE WITH V - Creative Content Studio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <!-- Preloader -->
+  <div class="preloader" id="preloader">
+    <div class="loader-content">
+      <div class="logo-animation">
+        <span class="logo-text">W</span>
+        <span class="logo-text">I</span>
+        <span class="logo-text">B</span>
+        <span class="logo-text">E</span>
+      </div>
+      <div class="loading-bar">
+        <div class="loading-progress"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Navigation -->
+  <nav class="floating-nav">
+    <div class="nav-container">
+      <div class="nav-brand">
+        <div class="brand-logo">
+          <i class="fas fa-film"></i>
+          <span>WIBE WITH V</span>
+        </div>
+      </div>
+      
+      <div class="nav-menu">
+        <a href="#home" class="nav-link active">
+          <i class="fas fa-home"></i>
+          <span>Home</span>
+        </a>
+        <a href="#latest-shorts" class="nav-link">
+          <i class="fas fa-video"></i>
+          <span>Latest Shorts</span>
+        </a>
+        <a href="#recent-vlog" class="nav-link">
+          <i class="fas fa-camera"></i>
+          <span>Vlogs</span>
+        </a>
+        <a href="#best-shorts" class="nav-link">
+          <i class="fas fa-star"></i>
+          <span>Best Shorts</span>
+        </a>
+        <a href="#achievements" class="nav-link">
+          <i class="fas fa-trophy"></i>
+          <span>Achievements</span>
+        </a>
+        <a href="#testimonials" class="nav-link">
+          <i class="fas fa-comments"></i>
+          <span>Reviews</span>
+        </a>
+        <a href="#contact" class="nav-link">
+          <i class="fas fa-envelope"></i>
+          <span>Contact</span>
+        </a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button class="menu-toggle" id="menuToggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero-section">
+    <div class="hero-background">
+      <div class="gradient-overlay"></div>
+      <div class="floating-elements">
+        <div class="floating-icon"><i class="fas fa-film"></i></div>
+        <div class="floating-icon"><i class="fas fa-camera"></i></div>
+        <div class="floating-icon"><i class="fas fa-video"></i></div>
+        <div class="floating-icon"><i class="fas fa-star"></i></div>
+      </div>
+    </div>
+    
+    <div class="hero-content">
+      <div class="hero-badge">
+        <i class="fas fa-play-circle"></i>
+        <span>Creative Content Studio</span>
+      </div>
+      
+      <h1 class="hero-title">
+        <span class="title-line">Let's Create</span>
+        <span class="title-line highlight">Amazing Content</span>
+      </h1>
+      
+      <p class="hero-description">
+        Join us on a journey of creativity, collaboration, and impactful storytelling that inspires millions!
+      </p>
+      
+      <div class="hero-stats">
+        <div class="stat-item">
+          <div class="stat-number" data-target="17000">0</div>
+          <div class="stat-label">Subscribers</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-target="22000000">0</div>
+          <div class="stat-label">Views</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-target="120000">0</div>
+          <div class="stat-label">Watch Hours</div>
+        </div>
+      </div>
+      
+      <div class="hero-cta">
+        <a href="#latest-shorts" class="cta-button primary">
+          <i class="fas fa-play"></i>
+          <span>Watch Latest</span>
+        </a>
+        <a href="#contact" class="cta-button secondary">
+          <i class="fas fa-envelope"></i>
+          <span>Get In Touch</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Latest Shorts Section -->
+  <section id="latest-shorts" class="content-section">
+    <div class="section-header">
+      <div class="section-badge">
+        <i class="fas fa-fire"></i>
+        <span>Latest Releases</span>
+      </div>
+      <h2 class="section-title">Latest Shortfilms</h2>
+      <p class="section-subtitle">Experience our newest cinematic creations with powerful storytelling</p>
+    </div>
+    
+    <div class="video-grid">
+      <div class="video-card premium">
+        <div class="video-thumbnail">
+          <img src="https://img.youtube.com/vi/lfm0tghWP8Q/maxresdefault.jpg" alt="MANA OORU SRIKAKULAM Thumbnail" class="youtube-thumbnail">
+          <div class="video-overlay">
+            <div class="play-button" onclick="openYouTubeVideo('lfm0tghWP8Q')">
+              <i class="fas fa-play"></i>
+            </div>
+          </div>
+        </div>
+        <div class="video-content">
+          <div class="video-badge">New Release</div>
+          <h3>MANA OORU SRIKAKULAM</h3>
+          <p>75 Years of Legacy, Culture & Pride – Mana Ooru Srikakulam, a tribute to our roots.</p>
+          <div class="video-meta">
+            <span><i class="fas fa-user"></i> Written & Directed by VEERABHADRA VUTLA</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="video-card">
+        <div class="video-thumbnail">
+          <img src="https://img.youtube.com/vi/jHRf8MKQuPM/maxresdefault.jpg" alt="YUDDHAM SHARANAM Thumbnail" class="youtube-thumbnail">
+          <div class="video-overlay">
+            <div class="play-button" onclick="openYouTubeVideo('jHRf8MKQuPM')">
+              <i class="fas fa-play"></i>
+            </div>
+          </div>
+        </div>
+        <div class="video-content">
+          <div class="video-badge">Goosebumps Guaranteed</div>
+          <h3>YUDDHAM SHARANAM</h3>
+          <p>A Telugu shortfilm crafted with intense emotions, friendship, and drama, written & directed by me with a youthful storytelling touch.</p>
+          <div class="video-meta">
+            <span><i class="fas fa-user"></i> Written & Directed by VEERABHADRA VUTLA</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="video-card">
+        <div class="video-thumbnail">
+          <img src="https://img.youtube.com/vi/jjNFQyPcUfk/maxresdefault.jpg" alt="THOLISARIGA Thumbnail" class="youtube-thumbnail">
+          <div class="video-overlay">
+            <div class="play-button" onclick="openYouTubeVideo('jjNFQyPcUfk')">
+              <i class="fas fa-play"></i>
+            </div>
+          </div>
+        </div>
+        <div class="video-content">
+          <div class="video-badge">Story of Love</div>
+          <h3>THOLISARIGA</h3>
+          <p>Abhay and Shravya know they love each other but never said it. An emotional story of first love!</p>
+          <div class="video-meta">
+            <span><i class="fas fa-user"></i> Written & Directed by VEERABHADRA VUTLA</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="video-card">
+        <div class="video-thumbnail">
+          <img src="https://img.youtube.com/vi/h4oaxegeV0k/maxresdefault.jpg" alt="SATYA CASE-2 Thumbnail" class="youtube-thumbnail">
+          <div class="video-overlay">
+            <div class="play-button" onclick="openYouTubeVideo('h4oaxegeV0k')">
+              <i class="fas fa-play"></i>
+            </div>
+          </div>
+        </div>
+        <div class="video-content">
+          <div class="video-badge">Investigative Thriller</div>
+          <h3>SATYA CASE-2</h3>
+          <p>Satya takes on a new case related to his first one. Twists and surprises await!</p>
+          <div class="video-meta">
+            <span><i class="fas fa-user"></i> Written & Directed by VEERABHADRA VUTLA</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="video-card">
+        <div class="video-thumbnail">
+          <img src="https://img.youtube.com/vi/8EeW6OdCNpA/maxresdefault.jpg" alt="EXIT Thumbnail" class="youtube-thumbnail">
+          <div class="video-overlay">
+            <div class="play-button" onclick="openYouTubeVideo('8EeW6OdCNpA')">
+              <i class="fas fa-play"></i>
+    </div>
+          </div>
+        </div>
+        <div class="video-content">
+          <div class="video-badge">Time Travel Film</div>
+          <h3>EXIT</h3>
+          <p>Exit – a thrilling time-travel shortfilm exploring choices, consequences, and second chances.</p>
+          <div class="video-meta">
+            <span><i class="fas fa-user"></i> Directed by AVI</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="video-card">
+        <div class="video-thumbnail">
+          <img src="https://img.youtube.com/vi/Wog-Zp4pLoA/maxresdefault.jpg" alt="SATYA CASE-1 Thumbnail" class="youtube-thumbnail">
+          <div class="video-overlay">
+            <div class="play-button" onclick="openYouTubeVideo('Wog-Zp4pLoA')">
+              <i class="fas fa-play"></i>
+            </div>
+          </div>
+        </div>
+        <div class="video-content">
+          <div class="video-badge">Crime Thriller</div>
+        <h3>SATYA CASE-1</h3>
+        <p>A law student investigates suspicious deaths in his hometown. An intense mystery thriller!</p>
+          <div class="video-meta">
+            <span><i class="fas fa-user"></i> Written & Directed by VEERABHADRA VUTLA</span>
+      </div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Recent Vlog Section -->
+  <section id="recent-vlog" class="content-section alt-bg">
+    <div class="section-header">
+      <div class="section-badge">
+        <i class="fas fa-camera"></i>
+        <span>Behind The Scenes</span>
+      </div>
+    <h2 class="section-title">Recent Vlog</h2>
+      <p class="section-subtitle">Get a glimpse into our daily lives and creative process</p>
+    </div>
+    
+    <div class="vlog-showcase">
+      <div class="vlog-card featured">
+        <div class="vlog-thumbnail">
+          <img src="https://img.youtube.com/vi/w5_gM4Ww4wQ/maxresdefault.jpg" alt="LPU to Home Travel Vlog Thumbnail" class="youtube-thumbnail">
+          <div class="vlog-overlay">
+            <div class="vlog-badge">Featured</div>
+            <div class="play-button large" onclick="openYouTubeVideo('w5_gM4Ww4wQ')">
+              <i class="fas fa-play"></i>
+            </div>
+          </div>
+        </div>
+        <div class="vlog-content">
+        <h3>LPU to Home Travel Vlog</h3>
+        <p>A travel vlog covering the journey from LPU to Delhi, Delhi to Vizag, and Vizag to Home!</p>
+          <div class="vlog-stats">
+            <div class="stat">
+              <i class="fas fa-clock"></i>
+              <span>15:42</span>
+            </div>
+            <div class="stat">
+              <i class="fas fa-map-marker-alt"></i>
+              <span>Multi-City</span>
+            </div>
+            <div class="stat">
+              <i class="fas fa-eye"></i>
+              <span>28K+ views</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="vlog-card">
+        <div class="vlog-thumbnail">
+          <img src="https://img.youtube.com/vi/PnZsJGs4EhY/maxresdefault.jpg" alt="Shooting Accident Vlog Thumbnail" class="youtube-thumbnail">
+          <div class="vlog-overlay">
+            <div class="play-button large" onclick="openYouTubeVideo('PnZsJGs4EhY')">
+              <i class="fas fa-play"></i>
+            </div>
+          </div>
+        </div>
+        <div class="vlog-content">
+          <h3>🎥 SHOOTING తర్వాత భారీ ప్రమాదం!😢|చెయ్యని తప్పుకు శిక్ష!⚠️| అసలు ఏమి జరిగింది?🚨 | Unexpected Accident</h3>
+          <p>Behind the scenes of filmmaking - the unexpected challenges and accidents that happen during shoots!</p>
+          <div class="vlog-stats">
+            <div class="stat">
+              <i class="fas fa-clock"></i>
+              <span>12:35</span>
+            </div>
+            <div class="stat">
+              <i class="fas fa-map-marker-alt"></i>
+              <span>Film Set</span>
+            </div>
+            <div class="stat">
+              <i class="fas fa-eye"></i>
+              <span>35K+ views</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Best Shorts Section -->
+  <section id="best-shorts" class="content-section">
+    <div class="section-header">
+      <div class="section-badge">
+        <i class="fas fa-crown"></i>
+        <span>Top Performers</span>
+      </div>
+    <h2 class="section-title">Best Shorts</h2>
+      <p class="section-subtitle">Our most viral and beloved short-form content</p>
+    </div>
+    
+    <div class="shorts-grid">
+      <div class="short-card viral">
+        <div class="short-thumbnail">
+          <img src="https://img.youtube.com/vi/wDfZzcLYPOs/maxresdefault.jpg" alt="Best Short #1 Thumbnail" class="youtube-thumbnail">
+          <div class="short-overlay">
+            <div class="viral-badge">
+              <i class="fas fa-fire"></i>
+              <span>Viral</span>
+            </div>
+            <div class="play-button" onclick="openYouTubeShort('wDfZzcLYPOs')">
+              <i class="fas fa-play"></i>
+            </div>
+          </div>
+        </div>
+        <div class="short-content">
+        <h3>Best Short #1</h3>
+          <div class="short-stats">
+            <span><i class="fas fa-eye"></i> 1.2M+</span>
+            <span><i class="fas fa-heart"></i> 89K</span>
+      </div>
+        </div>
+      </div>
+      
+      <div class="short-card trending">
+        <div class="short-thumbnail">
+          <img src="https://img.youtube.com/vi/Vxlh-S2fq6o/maxresdefault.jpg" alt="Best Short #2 Thumbnail" class="youtube-thumbnail">
+          <div class="short-overlay">
+            <div class="trending-badge">
+              <i class="fas fa-trending-up"></i>
+              <span>Trending</span>
+            </div>
+            <div class="play-button" onclick="openYouTubeShort('Vxlh-S2fq6o')">
+              <i class="fas fa-play"></i>
+            </div>
+          </div>
+        </div>
+        <div class="short-content">
+        <h3>Best Short #2</h3>
+          <div class="short-stats">
+            <span><i class="fas fa-eye"></i> 890K+</span>
+            <span><i class="fas fa-heart"></i> 54K</span>
+      </div>
+        </div>
+      </div>
+      
+      <div class="short-card popular">
+        <div class="short-thumbnail">
+          <img src="https://img.youtube.com/vi/6rM-7mRb7-8/maxresdefault.jpg" alt="Best Short #3 Thumbnail" class="youtube-thumbnail">
+          <div class="short-overlay">
+            <div class="popular-badge">
+              <i class="fas fa-star"></i>
+              <span>Popular</span>
+            </div>
+            <div class="play-button" onclick="openYouTubeShort('6rM-7mRb7-8')">
+              <i class="fas fa-play"></i>
+            </div>
+          </div>
+        </div>
+        <div class="short-content">
+        <h3>Best Short #3</h3>
+          <div class="short-stats">
+            <span><i class="fas fa-eye"></i> 750K+</span>
+            <span><i class="fas fa-heart"></i> 54K</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Achievements Section -->
+  <section id="achievements" class="content-section alt-bg">
+    <div class="section-header">
+      <div class="section-badge">
+        <i class="fas fa-trophy"></i>
+        <span>Our Success</span>
+      </div>
+    <h2 class="section-title">Achievements</h2>
+      <p class="section-subtitle">Celebrating milestones and recognition in our creative journey</p>
+    </div>
+  
+    <!-- Milestones Category -->
+    <div class="achievement-category">
+      <h3 class="category-title">
+        <i class="fas fa-chart-line"></i>
+        <span>Milestones</span>
+      </h3>
+      <div class="achievement-grid">
+        <div class="achievement-card milestone">
+          <div class="achievement-icon">
+            <i class="fas fa-clock"></i>
+          </div>
+          <div class="achievement-content">
+            <h4>128,000+ Watchtime Hours</h4>
+            <p><span class="counter" data-target="128000"></span> Hours of total watchtime from our audience!</p>
+            <div class="achievement-progress">
+              <div class="progress-bar" style="width: 85%"></div>
+            </div>
+          </div>
+      </div>
+  
+        <div class="achievement-card milestone">
+          <div class="achievement-icon">
+            <i class="fas fa-eye"></i>
+          </div>
+          <div class="achievement-content">
+            <h4>23 Million Lifetime Views</h4>
+            <p><span class="counter" data-target="23000000">0</span> total views across all our content!</p>
+            <div class="achievement-progress">
+              <div class="progress-bar" style="width: 92%"></div>
+            </div>
+          </div>
+      </div>
+  
+        <div class="achievement-card milestone">
+          <div class="achievement-icon">
+            <i class="fas fa-users"></i>
+          </div>
+          <div class="achievement-content">
+            <h4>18K+ Subscribers</h4>
+            <p><span class="counter" data-target="18000">0</span> amazing subscribers supporting us!</p>
+            <div class="achievement-progress">
+              <div class="progress-bar" style="width: 78%"></div>
+            </div>
+          </div>
+      </div>
+  
+        <div class="achievement-card milestone">
+          <div class="achievement-icon">
+            <i class="fas fa-video"></i>
+          </div>
+          <div class="achievement-content">
+        <h4>Many 1M+ Shorts</h4>
+        <p>Several of our short videos have crossed 100K+ views!</p>
+            <div class="achievement-progress">
+              <div class="progress-bar" style="width: 95%"></div>
+      </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  
+    <!-- Recognition Category -->
+    <div class="achievement-category">
+      <h3 class="category-title">
+        <i class="fas fa-award"></i>
+        <span>Recognition</span>
+      </h3>
+      <div class="achievement-grid">
+        <div class="achievement-card recognition">
+          <div class="achievement-icon">
+            <i class="fas fa-film"></i>
+          </div>
+          <div class="achievement-content">
+        <h4>Indian Film House Nomination</h4>
+        <p>Our shortfilms got nominated at Indian Film House!</p>
+            <div class="recognition-badge">
+              <i class="fas fa-medal"></i>
+              <span>Official Nomination</span>
+            </div>
+          </div>
+      </div>
+  
+        <div class="achievement-card recognition">
+          <div class="achievement-icon">
+            <i class="fas fa-trophy"></i>
+          </div>
+          <div class="achievement-content">
+        <h4>Film Festivals Selections</h4>
+        <p>Selected for various film festivals under different categories!</p>
+            <div class="recognition-badge">
+              <i class="fas fa-star"></i>
+              <span>Festival Selection</span>
+      </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+    <!-- Testimonials Section -->
+  <section id="testimonials" class="content-section">
+    <div class="section-header">
+      <div class="section-badge">
+        <i class="fas fa-heart"></i>
+        <span>Community Love</span>
+      </div>
+      <h2 class="section-title">What Our Viewers Say</h2>
+      <p class="section-subtitle">Real feedback from our amazing community</p>
+    </div>
+    
+    <div class="testimonials-container">
+      <div class="testimonials-track">
+            <div class="testimonial-card">
+          <div class="testimonial-avatar">
+              <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Sai Teja" />
+            <div class="avatar-badge">
+              <i class="fas fa-verified"></i>
+            </div>
+          </div>
+          <div class="testimonial-content">
+            <div class="testimonial-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <h4>Sai Teja</h4>
+              <p>"Mee short films super! Chala emotional scenes unnai, waiting for your next release."</p>
+            <div class="testimonial-meta">
+              <span><i class="fas fa-thumbs-up"></i> Helpful</span>
+              <span><i class="fas fa-clock"></i> 2 days ago</span>
+            </div>
+          </div>
+        </div>
+        
+            <div class="testimonial-card">
+          <div class="testimonial-avatar">
+              <img src="https://randomuser.me/api/portraits/women/25.jpg" alt="Harika Reddy" />
+            <div class="avatar-badge">
+              <i class="fas fa-verified"></i>
+            </div>
+          </div>
+          <div class="testimonial-content">
+            <div class="testimonial-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <h4>Harika Reddy</h4>
+              <p>"Malli malli choodalani undi! Excellent storytelling. Proud to see Telugu content like this."</p>
+            <div class="testimonial-meta">
+              <span><i class="fas fa-thumbs-up"></i> Helpful</span>
+              <span><i class="fas fa-clock"></i> 1 week ago</span>
+            </div>
+          </div>
+        </div>
+        
+            <div class="testimonial-card">
+          <div class="testimonial-avatar">
+              <img src="https://randomuser.me/api/portraits/men/29.jpg" alt="Kiran Kumar" />
+            <div class="avatar-badge">
+              <i class="fas fa-verified"></i>
+            </div>
+          </div>
+          <div class="testimonial-content">
+            <div class="testimonial-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <h4>Kiran Kumar</h4>
+              <p>"Your vlogs are realistic and entertaining. Na friends andariki cheppesa!"</p>
+            <div class="testimonial-meta">
+              <span><i class="fas fa-thumbs-up"></i> Helpful</span>
+              <span><i class="fas fa-clock"></i> 3 days ago</span>
+            </div>
+          </div>
+        </div>
+        
+            <div class="testimonial-card">
+          <div class="testimonial-avatar">
+              <img src="https://randomuser.me/api/portraits/women/35.jpg" alt="Anusha Palle" />
+            <div class="avatar-badge">
+              <i class="fas fa-verified"></i>
+            </div>
+          </div>
+          <div class="testimonial-content">
+            <div class="testimonial-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <h4>Anusha Palle</h4>
+              <p>"Memu family tho kuda chusam! Clean and heart-touching content, brother."</p>
+            <div class="testimonial-meta">
+              <span><i class="fas fa-thumbs-up"></i> Helpful</span>
+              <span><i class="fas fa-clock"></i> 5 days ago</span>
+            </div>
+          </div>
+        </div>
+        
+            <div class="testimonial-card">
+          <div class="testimonial-avatar">
+              <img src="https://randomuser.me/api/portraits/men/53.jpg" alt="Ramesh Babu" />
+            <div class="avatar-badge">
+              <i class="fas fa-verified"></i>
+            </div>
+          </div>
+          <div class="testimonial-content">
+            <div class="testimonial-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <h4>Ramesh Babu</h4>
+              <p>"Chala inspiring ga undi! Wibe with V team ki best wishes."</p>
+            <div class="testimonial-meta">
+              <span><i class="fas fa-thumbs-up"></i> Helpful</span>
+              <span><i class="fas fa-clock"></i> 1 week ago</span>
+            </div>
+          </div>
+        </div>
+        
+            <div class="testimonial-card">
+          <div class="testimonial-avatar">
+              <img src="https://randomuser.me/api/portraits/women/60.jpg" alt="Deepika Naidu" />
+            <div class="avatar-badge">
+              <i class="fas fa-verified"></i>
+            </div>
+          </div>
+          <div class="testimonial-content">
+            <div class="testimonial-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <h4>Deepika Naidu</h4>
+              <p>"Editing top-notch! Nenu kuda start cheyyali ani alochistunnanu."</p>
+            <div class="testimonial-meta">
+              <span><i class="fas fa-thumbs-up"></i> Helpful</span>
+              <span><i class="fas fa-clock"></i> 4 days ago</span>
+            </div>
+          </div>
+        </div>
+        
+            <div class="testimonial-card">
+          <div class="testimonial-avatar">
+              <img src="https://randomuser.me/api/portraits/men/70.jpg" alt="Vamsi Krishna" />
+            <div class="avatar-badge">
+              <i class="fas fa-verified"></i>
+            </div>
+          </div>
+          <div class="testimonial-content">
+            <div class="testimonial-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <h4>Vamsi Krishna</h4>
+              <p>"Telugu short films ki intha quality ante, hats off! Proud subscriber."</p>
+            <div class="testimonial-meta">
+              <span><i class="fas fa-thumbs-up"></i> Helpful</span>
+              <span><i class="fas fa-clock"></i> 2 weeks ago</span>
+            </div>
+          </div>
+        </div>
+        
+            <div class="testimonial-card">
+          <div class="testimonial-avatar">
+              <img src="https://randomuser.me/api/portraits/women/80.jpg" alt="Pavani" />
+            <div class="avatar-badge">
+              <i class="fas fa-verified"></i>
+            </div>
+          </div>
+          <div class="testimonial-content">
+            <div class="testimonial-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <h4>Pavani</h4>
+              <p>"Vlogs super fun and relatable! Everyday mana lives lo jarige moments."</p>
+            <div class="testimonial-meta">
+              <span><i class="fas fa-thumbs-up"></i> Helpful</span>
+              <span><i class="fas fa-clock"></i> 6 days ago</span>
+            </div>
+          </div>
+        </div>
+        
+            <div class="testimonial-card">
+          <div class="testimonial-avatar">
+              <img src="https://randomuser.me/api/portraits/men/52.jpg" alt="Rohit Reddy" />
+            <div class="avatar-badge">
+              <i class="fas fa-verified"></i>
+            </div>
+          </div>
+          <div class="testimonial-content">
+            <div class="testimonial-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <h4>Rohit Reddy</h4>
+              <p>"Content chala clean and inspiring undi! Waiting for next series."</p>
+            <div class="testimonial-meta">
+              <span><i class="fas fa-thumbs-up"></i> Helpful</span>
+              <span><i class="fas fa-clock"></i> 1 week ago</span>
+            </div>
+          </div>
+        </div>
+          </div>
+          </div>
+        </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="content-section alt-bg">
+    <div class="section-header">
+      <div class="section-badge">
+        <i class="fas fa-envelope"></i>
+        <span>Get In Touch</span>
+      </div>
+      <h2 class="section-title">Let's Connect</h2>
+      <p class="section-subtitle">Ready to collaborate or just want to say hello? We'd love to hear from you!</p>
+    </div>
+    
+    <div class="contact-container">
+      <div class="contact-info">
+        <div class="contact-card">
+          <div class="contact-icon">
+            <i class="fas fa-envelope"></i>
+          </div>
+          <h4>Email Us</h4>
+          <p>wibewithv@gmail.com</p>
+          <a href="mailto:wibewithv@gmail.com" class="contact-link">Send Email</a>
+        </div>
+        
+        <div class="contact-card">
+          <div class="contact-icon">
+            <i class="fas fa-map-marker-alt"></i>
+          </div>
+          <h4>Location</h4>
+          <p>Srikakulam, Andhra Pradesh</p>
+          <span class="contact-note">Creative Hub</span>
+        </div>
+        
+        <div class="contact-card">
+          <div class="contact-icon">
+            <i class="fas fa-clock"></i>
+          </div>
+          <h4>Response Time</h4>
+          <p>As Early As Possible</p>
+          <span class="contact-note">We're quick!</span>
+        </div>
+      </div>
+      
+      <!-- Collaboration Form -->
+      <div class="collaboration-section">
+        <h4>Want to Work With Us?</h4>
+        <p>Join our creative team! Share your details and let's create amazing content together.</p>
+        
+        <form class="collaboration-form" id="collaborationForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+              <label for="contact">Contact Number *</label>
+              <input type="tel" id="contact" name="contact" required>
+            </div>
+          </div>
+          
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+              <label for="place">Place/City *</label>
+              <input type="text" id="place" name="place" required>
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label for="interest">Area of Interest *</label>
+            <select id="interest" name="interest" required>
+              <option value="">Select your interest</option>
+              <option value="acting">Acting</option>
+              <option value="direction">Direction</option>
+              <option value="cinematography">Cinematography</option>
+              <option value="editing">Video Editing</option>
+              <option value="scriptwriting">Script Writing</option>
+              <option value="sound">Sound Design</option>
+              <option value="production">Production</option>
+              <option value="marketing">Marketing & Promotion</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          
+          <div class="form-group">
+            <label for="experience">Previous Work Experience</label>
+            <textarea id="experience" name="experience" rows="3" placeholder="Tell us about your previous work, projects, or experience in the field..."></textarea>
+          </div>
+          
+          <div class="form-group">
+            <label for="social">Social Media IDs</label>
+            <textarea id="social" name="social" rows="2" placeholder="Instagram, YouTube, Twitter, LinkedIn, etc. (Optional)"></textarea>
+          </div>
+          
+          <div class="form-group">
+            <label for="message">Why do you want to join us? *</label>
+            <textarea id="message" name="message" rows="4" required placeholder="Share your motivation and what you can bring to our team..."></textarea>
+          </div>
+          
+          <button type="submit" class="submit-btn">
+            <i class="fas fa-paper-plane"></i>
+            <span>Send Application</span>
+          </button>
+        </form>
+      </div>
+      
+      <div class="social-links">
+        <h4>Follow Our Journey</h4>
+        <div class="social-grid">
+          <a href="https://instagram.com/wibewithv" target="_blank" class="social-card instagram">
+            <div class="social-icon">
+              <i class="fab fa-instagram"></i>
+            </div>
+            <div class="social-info">
+              <h5>Instagram</h5>
+              <p>@wibewithv</p>
+            </div>
+            <div class="social-arrow">
+              <i class="fas fa-arrow-right"></i>
+            </div>
+          </a>
+          
+          <a href="https://www.youtube.com/@Wibewithv" target="_blank" class="social-card youtube">
+            <div class="social-icon">
+              <i class="fab fa-youtube"></i>
+            </div>
+            <div class="social-info">
+              <h5>YouTube</h5>
+              <p>WIBE WITH V</p>
+            </div>
+            <div class="social-arrow">
+              <i class="fas fa-arrow-right"></i>
+            </div>
+          </a>
+          
+          <a href="mailto:wibewithv@gmail.com" class="social-card email">
+            <div class="social-icon">
+              <i class="fas fa-envelope"></i>
+            </div>
+            <div class="social-info">
+              <h5>Email</h5>
+              <p>wibewithv@gmail.com</p>
+            </div>
+            <div class="social-arrow">
+              <i class="fas fa-arrow-right"></i>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <i class="fas fa-film"></i>
+          <span>WIBE WITH V</span>
+        </div>
+        <p>Creating meaningful content that inspires and entertains millions worldwide.</p>
+      </div>
+      
+      <div class="footer-links">
+        <div class="footer-section">
+          <h5>Content</h5>
+          <ul>
+            <li><a href="#latest-shorts">Short Films</a></li>
+            <li><a href="#recent-vlog">Vlogs</a></li>
+            <li><a href="#best-shorts">Shorts</a></li>
+            <li><a href="#achievements">Achievements</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-section">
+          <h5>Community</h5>
+          <ul>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="mailto:wibewithv@gmail.com">Support</a></li>
+            <li><a href="#contact">Collaborate</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-section">
+          <h5>Legal</h5>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+            <li><a href="#">DMCA</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <div class="footer-stats">
+        <div class="stat">
+          <i class="fas fa-users"></i>
+          <span>18K+ Subscribers</span>
+        </div>
+        <div class="stat">
+          <i class="fas fa-eye"></i>
+          <span>23M+ Views</span>
+        </div>
+        <div class="stat">
+          <i class="fas fa-clock"></i>
+          <span>128K+ Hours</span>
+        </div>
+      </div>
+      
+      <div class="footer-copyright">
+        <p>&copy; 2025 WIBE WITH V. All Rights Reserved.</p>
+        <p>Made with <i class="fas fa-heart"></i> in India</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="backToTop">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
